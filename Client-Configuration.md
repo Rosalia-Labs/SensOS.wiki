@@ -10,3 +10,9 @@ The cloned github repo will be lacking certain elements that cannot be stored on
 * Ssh public keys placed in SensOS/client/sensos/stage-base/00-sensos/files/keys/authorized_keys will be copied into the senos-admin users ssh folder allowing you to use ssh without a password if you hold the corresponding private key.
 * These actions must take place before calling create-boot-image.sh.
 
+Once you have prepared the repo, the client boot image is prepared with the following steps:
+
+1. ./client/bin/generate-config.sh
+1. ./client/bin/create-boot-image.sh
+1. ./client/bin/burn-boot-image.sh
+
