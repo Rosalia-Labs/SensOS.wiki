@@ -6,7 +6,7 @@ The cloned github repo will be lacking certain elements that cannot be stored on
 
 Once you have prepared the repo, the client boot image is prepared with the following steps:
 
-1. SensOS/client/bin/generate-config.sh
-1. SensOS/client/bin/create-boot-image.sh
-1. SensOS/client/bin/burn-boot-image.sh
+1. [SensOS/client/bin/generate-config.sh](Generate Config)
+1. [SensOS/client/bin/create-boot-image.sh](Create Boot Image)
+1. [SensOS/client/bin/burn-boot-image.sh](Burn Boot Image)
 
