@@ -10,6 +10,6 @@ Options:
   -h, --help                     Show this help message and exit
 ```
 
-* The `remove-existing` option deletes anything found in SensOS/client/pi-gen/deploy.
+* The `remove-existing` option deletes anything found in `SensOS/client/pi-gen/deploy`.
 * `build-docker-images` will create tar files containing the docker images required for onboard data processing. These will be saved to the boot image and restored when docker is configured on the device. This allows devices to be setup without any internet connection.
-* The `continue` option just passes this to `build-docker.sh` in pi-gen. If your build fails part way, this will speed things up.
+* The `continue` option just passes this to `build-docker.sh` in `pi-gen`. If your build fails part way, this will speed things up.
