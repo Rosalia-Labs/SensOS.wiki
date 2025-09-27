@@ -1,12 +1,12 @@
 The cloned github repo will be lacking certain elements that cannot be stored on github. In particular, you can optionally add ssh keys for passwordless access to the client, and you can add the [BirdNET model](https://zenodo.org/records/15050749), which is required to run [BirdNET](https://github.com/birdnet-team/BirdNET-Analyzer) on the device.
 
 * The current version of SensOS uses [BirdNET_v2.4_tflite.zip](https://zenodo.org/records/15050749/files/BirdNET_v2.4_tflite.zip?download=1). The after unzipping the tflite archive, place the BirdNET_v2.4_tflite directory in SensOS/client/sensos/stage-base/00-sensos/files/docker/birdnet/model/.
-* [Ssh](https://www.openssh.com/) [public keys](https://www.ssh.com/academy/ssh/public-key-authentication) placed in SensOS/client/sensos/stage-base/00-sensos/files/keys/authorized_keys will be copied into the sensos-admin users ssh folder allowing you to use ssh without a password if you hold the corresponding private key.
+* [Ssh](https://www.openssh.com/) [public keys](https://www.ssh.com/academy/ssh/public-key-authentication) placed in `SensOS/client/sensos/stage-base/00-sensos/files/keys/authorized_keys` will be copied into the `sensos-admin` users ssh folder allowing you to use ssh without a password if you hold the corresponding private key.
 * These actions must take place before calling create-boot-image.sh.
 
 Once you have prepared the repo, the client boot image is prepared with the following steps:
 
-1. [SensOS/client/bin/generate-config.sh](Generate Config)
-1. [SensOS/client/bin/create-boot-image.sh](Create Boot Image)
-1. [SensOS/client/bin/burn-boot-image.sh](Burn Boot Image)
+1. [SensOS/client/bin/generate-config.sh](Generate-Config)
+1. [SensOS/client/bin/create-boot-image.sh](Create-Boot-Image)
+1. [SensOS/client/bin/burn-boot-image.sh](Burn-Boot-Image)
 
