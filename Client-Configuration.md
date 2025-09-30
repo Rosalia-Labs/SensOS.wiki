@@ -11,5 +11,5 @@ Once you have prepared the repo, the client boot image is prepared with the foll
 1. [SensOS/client/bin/create-boot-image.sh](Create-Boot-Image)
 1. [SensOS/client/bin/burn-boot-image.sh](Burn-Boot-Image)
 
-**Note:** There is a bug in recent versions of pi-gen that breaks docker-based builds. You can manually configure and build according to pi-gen's documentation as a workaround. To fix the bug, add `bmap-tools` to the list of packages installed in the docker image. The file to edit is `SensOS/client/pi-gen/Dockerfile`. Since this is a sub-module of the SensOS repo, it is not patched by default. If this bugs you as much as it bugs me, please let your feelings be known [here](https://github.com/RPi-Distro/pi-gen/issues/855).
+**Note:** There is a bug in recent versions of pi-gen that breaks docker-based builds. You can manually configure and build according to pi-gen's documentation as a workaround. Or you can add `bmap-tools` to the list of packages installed in the docker image before calling `build-docker.sh` in the pi-gen directory. The file to edit is `SensOS/client/pi-gen/Dockerfile`. Since this is a sub-module of the SensOS repo, it is not patched by default. If this bugs you as much as it bugs me, please let your feelings be known [here](https://github.com/RPi-Distro/pi-gen/issues/855).
 
