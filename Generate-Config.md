@@ -1,4 +1,4 @@
-The `generate-config.sh` script is a simple wrapper that writes the `SensOS/client/pi-gen/config` file used by pi-gen. You can create this file manually using any editor you like. The pi-gen documentation is [here](https://github.com/RPi-Distro/pi-gen). Here is the help message for `generate-config.sh`:
+The `generate-config.sh` script is a simple wrapper that writes the `SensOS/client/pi-gen/config` file used by pi-gen. You can create this file manually using any editor you like. The pi-gen documentation is [here](https://github.com/RPi-Distro/pi-gen#config). Here is the help message for `generate-config.sh`:
 
 ```
 Usage: ./client/bin/generate-config.sh [options]
@@ -22,7 +22,7 @@ Options:
   --help                                     Display this help message
 ```
 
-Most of these simply set defaults that are reasonable for users in the U.S. See the pi-gen documentation for more information.
+Most of these simply set defaults that are reasonable for users in the U.S. See the [pi-gen documentation](https://github.com/RPi-Distro/pi-gen#config) for more information.
 
 * The `enable-wifi-ap` option is specific to SensOS. When enabled, the pi will create an access point as soon as it is booted. You can join this network by choosing the `sensosnet` ssid and using the password `sensossensos`. This is obviously not secure, so you will want to disable this network later with `sudo systemctl disable auto-hotspot.service`, which will take effect after a reboot. Once connected to this WiFi network, you can reach the client using secure shell: `ssh <first-user-name>@10.42.0.1` and typing `<first-user-pass>`, which both default to `sensos`.
 * `disable-first-boot-user-rename` uses the values of `first-user-name` and `first-user-pass` when true. If you enable renaming, you must have a console and keyboard connected to the pi when it boots as you will be asked to enter these values. Note that it is possible to handle the pi first boot interaction using `ssh`. See the pi-gen documentation for more details.
