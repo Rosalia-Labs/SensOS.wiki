@@ -1,4 +1,4 @@
-The `generate-config.sh` script is a simple wrapper that writes the `SensOS/client/pi-gen/config` file used by pi-gen. You can create this file manually using any editor you like. The documentation is [here](https://github.com/RPi-Distro/pi-gen). Here is the help message:
+The `generate-config.sh` script is a simple wrapper that writes the `SensOS/client/pi-gen/config` file used by pi-gen. You can create this file manually using any editor you like. The pi-gen documentation is [here](https://github.com/RPi-Distro/pi-gen). Here is the help message for `generate-config.sh`:
 
 ```
 Usage: ./client/bin/generate-config.sh [options]
