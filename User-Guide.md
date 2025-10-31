@@ -1,2 +1,1 @@
-A typical setup of SensOS will involve both [setting up a server instance](Server-Setup) and [configuring clients](Client-Configuration). If you have not done so already, you need to first clone the git repo.
-
+A typical setup of SensOS will involve both [setting up a server instance](Server-Setup) and [configuring clients](Client-Configuration). If you have not done so already, you need to first [clone the repo](https://github.com/Rosalia-Labs/SensOS?tab=readme-ov-file#getting-started).
