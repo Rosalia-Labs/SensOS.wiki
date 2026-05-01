@@ -1,3 +1,0 @@
-The server instance can be run directly from the git repo after cloning from the origin. You must have docker installed on the server. SensOS only runs in a Linux-type environment. On Windows, you can use the Windows Environment for Linux.
-
-This documentation is under construction...
